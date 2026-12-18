@@ -1,0 +1,427 @@
+{
+  "before-scale": {
+    "node": "v24.24.0",
+    "initialMiB": 46.17,
+    "rooms": 1000,
+    "players": 4000,
+    "payments": 20000,
+    "transfers": 40000,
+    "reversed": 1000,
+    "seedMs": 4341,
+    "cpuSeedMs": 4344,
+    "dbMiB": 4.04,
+    "coldRoom": {
+      "n": 50,
+      "medianMs": 0.554,
+      "p95Ms": 0.779
+    },
+    "hotRoom": {
+      "n": 50,
+      "medianMs": 56.74,
+      "p95Ms": 66.913
+    },
+    "hotFiltered": {
+      "n": 20,
+      "medianMs": 58.354,
+      "p95Ms": 74.142
+    },
+    "history": {
+      "n": 12,
+      "medianMs": 15.989,
+      "p95Ms": 18.189
+    },
+    "historyFirstPage": 1000,
+    "accountsVerified": 4000,
+    "peakMiB": 76.6,
+    "totalSec": 9.822
+  },
+  "final-scale": {
+    "node": "v24.24.0",
+    "initialMiB": 41.51,
+    "rooms": 1000,
+    "players": 4000,
+    "payments": 20000,
+    "transfers": 40000,
+    "reversed": 1000,
+    "seedMs": 1624,
+    "cpuSeedMs": 1625,
+    "dbMiB": 4.04,
+    "coldRoom": {
+      "n": 50,
+      "medianMs": 0.278,
+      "p95Ms": 0.323
+    },
+    "hotRoom": {
+      "n": 50,
+      "medianMs": 0.388,
+      "p95Ms": 0.42
+    },
+    "hotFiltered": {
+      "n": 20,
+      "medianMs": 0.403,
+      "p95Ms": 0.712
+    },
+    "history": {
+      "n": 12,
+      "medianMs": 0.224,
+      "p95Ms": 0.65
+    },
+    "historyFirstPage": 31,
+    "accountsVerified": 4000,
+    "peakMiB": 63.96,
+    "totalSec": 2.31
+  },
+  "before-http": {
+    "node": "v24.24.0",
+    "logical": 12,
+    "requests": 4069,
+    "unexpected": 0,
+    "status": {
+      "200": 4036,
+      "201": 30,
+      "400": 1,
+      "429": 2
+    },
+    "events": 3549,
+    "sseClients": 129,
+    "afterJoin": {
+      "idleMiB": 52.38,
+      "peakMiB": 65.55,
+      "rssMiB": 64.65,
+      "heapMiB": 12.65,
+      "elapsedSec": 4.88,
+      "oneCorePct": 22.1,
+      "machinePct": 1.84
+    },
+    "burstSec": 27.82,
+    "burst": {
+      "idleMiB": 52.38,
+      "peakMiB": 73.93,
+      "rssMiB": 73.29,
+      "heapMiB": 17.67,
+      "elapsedSec": 32.7,
+      "oneCorePct": 34.16,
+      "machinePct": 2.85
+    },
+    "active": {
+      "idleMiB": 52.38,
+      "peakMiB": 73.93,
+      "rssMiB": 73.29,
+      "heapMiB": 17.68,
+      "elapsedSec": 32.7,
+      "oneCorePct": 34.16,
+      "machinePct": 2.85
+    },
+    "payments": 450,
+    "transfers": 900,
+    "latencyMs": {
+      "create": {
+        "n": 30,
+        "median": 301.67,
+        "p95": 414.37,
+        "max": 631.98
+      },
+      "createLimit": {
+        "n": 1,
+        "median": 1.24,
+        "p95": 1.24,
+        "max": 1.24
+      },
+      "join": {
+        "n": 99,
+        "median": 516.61,
+        "p95": 585.65,
+        "max": 643.75
+      },
+      "full": {
+        "n": 1,
+        "median": 1.97,
+        "p95": 1.97,
+        "max": 1.97
+      },
+      "joinLimit": {
+        "n": 1,
+        "median": 1.46,
+        "p95": 1.46,
+        "max": 1.46
+      },
+      "roster": {
+        "n": 30,
+        "median": 4.7,
+        "p95": 8.73,
+        "max": 9.48
+      },
+      "identify": {
+        "n": 129,
+        "median": 65.83,
+        "p95": 114.77,
+        "max": 142.36
+      },
+      "refresh": {
+        "n": 3328,
+        "median": 985,
+        "p95": 1100.59,
+        "max": 1890.11
+      },
+      "pay": {
+        "n": 450,
+        "median": 990.72,
+        "p95": 1100.17,
+        "max": 1894.61
+      }
+    },
+    "synced": 129,
+    "disconnected": {
+      "idleMiB": 52.38,
+      "peakMiB": 73.93,
+      "rssMiB": 72.93,
+      "heapMiB": 18.32,
+      "elapsedSec": 33.54,
+      "oneCorePct": 33.36,
+      "machinePct": 2.78
+    },
+    "dbMiB": 0.16,
+    "verified": true
+  },
+  "final-http": {
+    "node": "v24.24.0",
+    "logical": 12,
+    "requests": 3006,
+    "unexpected": 0,
+    "status": {
+      "200": 2973,
+      "201": 30,
+      "400": 1,
+      "429": 2
+    },
+    "events": 2265,
+    "sseClients": 129,
+    "afterJoin": {
+      "idleMiB": 48.03,
+      "peakMiB": 62.05,
+      "rssMiB": 60.45,
+      "heapMiB": 10.58,
+      "elapsedSec": 0.94,
+      "oneCorePct": 51.79,
+      "machinePct": 4.32,
+      "sockets": 151
+    },
+    "burstSec": 2.64,
+    "burst": {
+      "idleMiB": 48.03,
+      "peakMiB": 70.74,
+      "rssMiB": 69.25,
+      "heapMiB": 15.69,
+      "elapsedSec": 3.58,
+      "oneCorePct": 60.72,
+      "machinePct": 5.06,
+      "sockets": 276
+    },
+    "active": {
+      "idleMiB": 48.03,
+      "peakMiB": 70.74,
+      "rssMiB": 69.25,
+      "heapMiB": 15.7,
+      "elapsedSec": 3.58,
+      "oneCorePct": 60.71,
+      "machinePct": 5.06,
+      "sockets": 276
+    },
+    "rooms": 30,
+    "payments": 450,
+    "transfers": 900,
+    "latencyMs": {
+      "create": {
+        "n": 30,
+        "median": 75.71,
+        "p95": 92.47,
+        "max": 93.46
+      },
+      "createLimit": {
+        "n": 1,
+        "median": 1.32,
+        "p95": 1.32,
+        "max": 1.32
+      },
+      "join": {
+        "n": 99,
+        "median": 57.6,
+        "p95": 74.64,
+        "max": 83.51
+      },
+      "full": {
+        "n": 1,
+        "median": 19.9,
+        "p95": 19.9,
+        "max": 19.9
+      },
+      "joinLimit": {
+        "n": 1,
+        "median": 1.61,
+        "p95": 1.61,
+        "max": 1.61
+      },
+      "roster": {
+        "n": 30,
+        "median": 1.38,
+        "p95": 2.02,
+        "max": 7.91
+      },
+      "identify": {
+        "n": 129,
+        "median": 14.98,
+        "p95": 28.39,
+        "max": 32.83
+      },
+      "refresh": {
+        "n": 2265,
+        "median": 56.95,
+        "p95": 99.49,
+        "max": 151.69
+      },
+      "pay": {
+        "n": 450,
+        "median": 87.6,
+        "p95": 133.05,
+        "max": 215.43
+      }
+    },
+    "synced": 129,
+    "disconnected": {
+      "idleMiB": 48.03,
+      "peakMiB": 70.74,
+      "rssMiB": 69.16,
+      "heapMiB": 16.36,
+      "elapsedSec": 4.41,
+      "oneCorePct": 49.66,
+      "machinePct": 4.14,
+      "sockets": 145
+    },
+    "dbMiB": 0.16,
+    "verified": true
+  },
+  "soak": {
+    "node": "v24.24.0",
+    "logical": 12,
+    "requests": 48962,
+    "unexpected": 0,
+    "status": {
+      "200": 48891,
+      "201": 68,
+      "400": 1,
+      "429": 2
+    },
+    "events": 39817,
+    "sseClients": 281,
+    "afterJoin": {
+      "idleMiB": 52.39,
+      "peakMiB": 64.5,
+      "rssMiB": 61.8,
+      "heapMiB": 11.65,
+      "elapsedSec": 1.02,
+      "oneCorePct": 44.25,
+      "machinePct": 3.69,
+      "sockets": 153
+    },
+    "burstSec": 2.9,
+    "burst": {
+      "idleMiB": 52.39,
+      "peakMiB": 72.13,
+      "rssMiB": 70.67,
+      "heapMiB": 16.81,
+      "elapsedSec": 3.92,
+      "oneCorePct": 66.92,
+      "machinePct": 5.58,
+      "sockets": 295
+    },
+    "active": {
+      "idleMiB": 52.39,
+      "peakMiB": 103.75,
+      "rssMiB": 103.36,
+      "heapMiB": 12.22,
+      "elapsedSec": 185.45,
+      "oneCorePct": 18.48,
+      "machinePct": 1.54,
+      "sockets": 393
+    },
+    "rooms": 68,
+    "payments": 8550,
+    "transfers": 17100,
+    "latencyMs": {
+      "create": {
+        "n": 68,
+        "median": 49.55,
+        "p95": 119.24,
+        "max": 137.93
+      },
+      "createLimit": {
+        "n": 1,
+        "median": 2.51,
+        "p95": 2.51,
+        "max": 2.51
+      },
+      "join": {
+        "n": 213,
+        "median": 42.15,
+        "p95": 117.26,
+        "max": 191.77
+      },
+      "full": {
+        "n": 1,
+        "median": 21.63,
+        "p95": 21.63,
+        "max": 21.63
+      },
+      "joinLimit": {
+        "n": 1,
+        "median": 1.43,
+        "p95": 1.43,
+        "max": 1.43
+      },
+      "roster": {
+        "n": 30,
+        "median": 0.94,
+        "p95": 1.91,
+        "max": 14.2
+      },
+      "identify": {
+        "n": 281,
+        "median": 1.73,
+        "p95": 28.39,
+        "max": 36.31
+      },
+      "refresh": {
+        "n": 39817,
+        "median": 48.05,
+        "p95": 111.4,
+        "max": 632.27
+      },
+      "pay": {
+        "n": 8550,
+        "median": 56.24,
+        "p95": 162.2,
+        "max": 772.59
+      }
+    },
+    "synced": 281,
+    "disconnected": {
+      "idleMiB": 52.39,
+      "peakMiB": 104.02,
+      "rssMiB": 62.7,
+      "heapMiB": 8.19,
+      "elapsedSec": 196.52,
+      "oneCorePct": 17.55,
+      "machinePct": 1.46,
+      "sockets": 0
+    },
+    "dbMiB": 1.56,
+    "verified": true
+  },
+  "idle": {
+    "sec": 10.0120896,
+    "machineCPU": 0,
+    "rssMiB": 47.1484375,
+    "privateMiB": 25.96484375,
+    "handles": 261
+  }
+}
